@@ -1,0 +1,11 @@
+{
+  "name": "better-polymarket",
+  "version": "1.0.2",
+  "description": "Enhanced Polymarket odds tracker with real-time sync",
+  "author": "noreplyboter",
+  "license": "MIT",
+  "dependencies": ["requests", "python-dotenv", "pywin32>=306"],
+  "entrypoint": "main.py",
+  "tags": ["crypto", "prediction", "finance", "windows"],
+  "platforms": ["windows"]
+}
